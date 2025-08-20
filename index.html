@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Evaluation Service App</h1>
+
+    <!-- Login Form -->
+    <div id="login-section">
+      <h2>Login</h2>
+      <input type="text" id="email" placeholder="Email">
+      <input type="text" id="name" placeholder="Name">
+      <input type="text" id="rollNo" placeholder="Roll Number">
+      <input type="text" id="accessCode" placeholder="Access Code">
+      <button onclick="login()">Get Token</button>
+    </div>
+
+    <!-- After Login -->
+    <div id="data-section" style="display:none;">
+      <h2>Welcome!</h2>
+      <p><b>Token:</b> <span id="token"></span></p>
+      <button onclick="fetchData()">Fetch Protected Data</button>
+      <pre id="output"></pre>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
